@@ -1,0 +1,9 @@
+{
+  "reference": "en",
+  "untranslated": "warning",
+  "minCoverage": 90,
+  "ignoreKeys": ["legacy.*"],
+  "allowUntranslated": ["app.title"],
+  "disableRules": [],
+  "ruleSeverity": {}
+}

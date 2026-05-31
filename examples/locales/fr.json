@@ -1,0 +1,13 @@
+{
+  "app": {
+    "title": "Acme Tableau de bord",
+    "welcome": "Bon retour, {name} !",
+    "logout": "Log out"
+  },
+  "cart": {
+    "items": "{count, plural, one {# article} other {# articles}}",
+    "total": "Total : {amount}",
+    "empty": ""
+  },
+  "notice": "Lisez nos <a>conditions</a> et notre <b>politique de confidentialité</b>."
+}

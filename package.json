@@ -1,0 +1,74 @@
+{
+  "name": "@didrod2539/i18nlint",
+  "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Lint i18n/l10n translation files locally: missing keys, placeholder mismatches, CLDR-aware incomplete plural forms, HTML tag drift and untranslated leftovers. Deterministic CLI, JSON/Markdown reports, no API key, no server.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "i18nlint": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "example": "node dist/cli.js scan examples/locales --reference en",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "i18n",
+    "l10n",
+    "internationalization",
+    "localization",
+    "translation",
+    "locale",
+    "i18n-linter",
+    "translation-checker",
+    "missing-keys",
+    "icu",
+    "pluralization",
+    "cldr",
+    "i18next",
+    "react-intl",
+    "gettext"
+  ],
+  "author": "didrod205 (https://github.com/didrod205)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/didrod205/i18nlint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/didrod205/i18nlint/issues"
+  },
+  "homepage": "https://github.com/didrod205/i18nlint#readme",
+  "dependencies": {
+    "cac": "^6.7.14",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

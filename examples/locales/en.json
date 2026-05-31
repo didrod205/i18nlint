@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "Acme Dashboard",
+    "welcome": "Welcome back, {name}!",
+    "logout": "Log out"
+  },
+  "cart": {
+    "items": "{count, plural, one {# item} other {# items}}",
+    "total": "Total: {amount}",
+    "empty": "Your cart is empty."
+  },
+  "notice": "Read our <a>terms</a> and <b>privacy policy</b>.",
+  "cta": "Get started"
+}

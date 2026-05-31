@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "Acme 대시보드",
+    "welcome": "{name}님, 다시 오신 것을 환영합니다!",
+    "logout": "로그아웃"
+  },
+  "cart": {
+    "items": "{count, plural, other {상품 #개}}",
+    "total": "합계: {amount}",
+    "empty": "장바구니가 비어 있습니다."
+  },
+  "notice": "<a>이용약관</a> 및 <b>개인정보 처리방침</b>을 확인하세요.",
+  "cta": "시작하기"
+}

@@ -1,0 +1,149 @@
+{
+  "tool": "i18nlint",
+  "version": "0.1.0",
+  "generatedAt": "2026-05-31T09:55:48.147Z",
+  "reference": "en",
+  "summary": {
+    "locales": 4,
+    "referenceKeys": 8,
+    "coverage": 92,
+    "score": 75,
+    "grade": "C",
+    "errors": 4,
+    "warnings": 2,
+    "infos": 1
+  },
+  "locales": [
+    {
+      "locale": "en",
+      "source": "examples/locales/en.json",
+      "isReference": true,
+      "referenceKeys": 8,
+      "translatedKeys": 8,
+      "missingKeys": 0,
+      "coverage": 100,
+      "score": 100,
+      "grade": "A",
+      "counts": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      },
+      "issues": []
+    },
+    {
+      "locale": "fr",
+      "source": "examples/locales/fr.json",
+      "isReference": false,
+      "referenceKeys": 8,
+      "translatedKeys": 6,
+      "missingKeys": 2,
+      "coverage": 75,
+      "score": 56,
+      "grade": "F",
+      "counts": {
+        "error": 2,
+        "warning": 1,
+        "info": 1
+      },
+      "issues": [
+        {
+          "rule": "missing-keys",
+          "severity": "error",
+          "locale": "fr",
+          "key": "cta",
+          "message": "Missing key \"cta\"",
+          "detail": "Reference (en): \"Get started\"",
+          "fix": "Add \"cta\" to fr."
+        },
+        {
+          "rule": "empty-value",
+          "severity": "warning",
+          "locale": "fr",
+          "key": "cart.empty",
+          "message": "Empty value for \"cart.empty\"",
+          "fix": "Provide a translation for \"cart.empty\", or remove the key."
+        },
+        {
+          "rule": "plural-incomplete",
+          "severity": "error",
+          "locale": "fr",
+          "key": "cart.items",
+          "message": "Incomplete plural in \"cart.items\" — missing `many`",
+          "detail": "fr requires one, many, other; found one, other.",
+          "fix": "Add the many plural branch(es) for fr."
+        },
+        {
+          "rule": "untranslated",
+          "severity": "info",
+          "locale": "fr",
+          "key": "app.logout",
+          "message": "\"app.logout\" looks untranslated (same as en)",
+          "detail": "Value: \"Log out\"",
+          "fix": "Translate \"app.logout\" for fr, or add it to allowUntranslated."
+        }
+      ]
+    },
+    {
+      "locale": "ko",
+      "source": "examples/locales/ko.json",
+      "isReference": false,
+      "referenceKeys": 8,
+      "translatedKeys": 8,
+      "missingKeys": 0,
+      "coverage": 100,
+      "score": 100,
+      "grade": "A",
+      "counts": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      },
+      "issues": []
+    },
+    {
+      "locale": "pl",
+      "source": "examples/locales/pl.json",
+      "isReference": false,
+      "referenceKeys": 8,
+      "translatedKeys": 8,
+      "missingKeys": 0,
+      "coverage": 100,
+      "score": 69,
+      "grade": "D",
+      "counts": {
+        "error": 2,
+        "warning": 1,
+        "info": 0
+      },
+      "issues": [
+        {
+          "rule": "extra-keys",
+          "severity": "warning",
+          "locale": "pl",
+          "key": "legacy.old",
+          "message": "Orphan key \"legacy.old\" not in reference",
+          "fix": "Remove \"legacy.old\" from pl, or add it to en if it's still used."
+        },
+        {
+          "rule": "placeholder-mismatch",
+          "severity": "error",
+          "locale": "pl",
+          "key": "cart.total",
+          "message": "Placeholder mismatch in \"cart.total\" (missing `amount`, unexpected `kwota`)",
+          "detail": "Expected `amount`, found `kwota`.",
+          "fix": "Use exactly the reference placeholders `amount`."
+        },
+        {
+          "rule": "plural-incomplete",
+          "severity": "error",
+          "locale": "pl",
+          "key": "cart.items",
+          "message": "Incomplete plural in \"cart.items\" — missing `few`, `many`",
+          "detail": "pl requires one, few, many, other; found one, other.",
+          "fix": "Add the few, many plural branch(es) for pl."
+        }
+      ]
+    }
+  ]
+}

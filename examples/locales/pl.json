@@ -1,0 +1,17 @@
+{
+  "app": {
+    "title": "Acme Panel",
+    "welcome": "Witaj ponownie, {name}!",
+    "logout": "Wyloguj się"
+  },
+  "cart": {
+    "items": "{count, plural, one {# produkt} other {# produktów}}",
+    "total": "Razem: {kwota}",
+    "empty": "Twój koszyk jest pusty."
+  },
+  "notice": "Przeczytaj nasze <a>warunki</a> i <b>politykę prywatności</b>.",
+  "cta": "Zaczynaj",
+  "legacy": {
+    "old": "Stare"
+  }
+}
